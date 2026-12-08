@@ -1,0 +1,6 @@
+{
+  "name": "OptikAR",
+  "description": "Optik profesyonelleri için gerçek zamanlı telefon kamerası tabanlı AR gözlük camı, odak, diyoptri ve kaplama simülatörü.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
