@@ -1,3 +1,6 @@
+import clinicSceneImg from '../assets/images/scene_clinic_reading_1796750906325.jpg';
+import nightSceneImg from '../assets/images/scene_night_driving_1796750906619.jpg';
+import sunnySceneImg from '../assets/images/scene_sunny_glare_1796750906422.jpg';
 import type {
   CalibrationScene,
   ClinicalPreset,
@@ -193,21 +196,21 @@ export const CALIBRATION_SCENES: CalibrationScene[] = [
     id: 'clinic',
     name: 'Klinik & Ekran',
     shortName: 'Klinik',
-    imageUrl: '/src/assets/images/scene_clinic_reading_1796750906325.jpg',
+    imageUrl: clinicSceneImg,
     description: 'Yakın okuma kartı, parlak ekran ve uzak Snellen eşeli',
   },
   {
     id: 'night',
     name: 'Gece Sürüşü',
     shortName: 'Gece',
-    imageUrl: '/src/assets/images/scene_night_driving_1796750906619.jpg',
+    imageUrl: nightSceneImg,
     description: 'LED araç farları, ıslak zemin ve parlama testi',
   },
   {
     id: 'sunny',
     name: 'Güneş & Parlama',
     shortName: 'Güneş',
-    imageUrl: '/src/assets/images/scene_sunny_glare_1796750906422.jpg',
+    imageUrl: sunnySceneImg,
     description: 'Su yüzeyi ve araç camında yatay güneş yansıması',
   },
 ];
